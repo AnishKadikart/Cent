@@ -15,9 +15,9 @@
 			"!**/cli",
 			"!**/public",
 			"!.*",
-			"!src/locale/lang/**/*.json",
+			"!**/src/locale/lang/**/*.json",
 			"!**/*.config.js",
-			"!scripts"
+			"!**/scripts"
 		]
 	},
 	"formatter": {
