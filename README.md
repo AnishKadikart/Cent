@@ -258,3 +258,17 @@ All API errors return a consistent JSON shape.
 | 422 | UNPROCESSABLE | Semantic validation failed |
 | 429 | RATE_LIMITED | Too many requests |
 | 500 | INTERNAL_ERROR | Server-side failure |
+
+
+## Project Stats
+
+![Stars](https://img.shields.io/github/stars/AnishKadikart/Cent?style=social)
+![Forks](https://img.shields.io/github/forks/AnishKadikart/Cent?style=social)
+![Contributors](https://img.shields.io/github/contributors/AnishKadikart/Cent)
+![Issues](https://img.shields.io/github/issues/AnishKadikart/Cent)
+![PRs](https://img.shields.io/github/issues-pr/AnishKadikart/Cent)
+
+![Build Status](https://img.shields.io/github/actions/workflow/status/AnishKadikart/Cent/ci.yml/main)
+![Coverage](https://img.shields.io/codecov/c/github/AnishKadikart/Cent/main)
+![Last Commit](https://img.shields.io/github/last-commit/AnishKadikart/Cent)
+![License](https://img.shields.io/github/license/AnishKadikart/Cent)
